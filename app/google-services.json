@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1094522707304",
+    "project_id": "sendartifact",
+    "storage_bucket": "sendartifact.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1094522707304:android:e7552c43346b3e53e64add",
+        "android_client_info": {
+          "package_name": "com.example.sendartifact"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrDBkbuZ57CWB-NtybB_ORkVUDtnfNZzc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
